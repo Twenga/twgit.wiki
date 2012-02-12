@@ -1,7 +1,7 @@
 # Twgit
 
 Afin de simplifier au maximum l'utilisation du nouveau workflow, un nouvel outil nommé **twgit** (Twenga git) a été développé sous licence [Creative Commons Attribution-NonCommercial-ShareAlike 3.0](http://creativecommons.org/licenses/by-nc-sa/3.0/), sur une architecture similaire à celle de [git-flow](https://github.com/nvie/gitflow).
-Le code source est hébergé sur Github : [](https://github.com/Twenga/twgit).
+Le code source est hébergé sur Github : [https://github.com/Twenga/twgit](https://github.com/Twenga/twgit).
 
 Ses fonctionnalités permettent :
 
