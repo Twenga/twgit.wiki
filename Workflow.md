@@ -1,7 +1,5 @@
 [ [[Home]] ][ Workflow ][ [[Twgit]] ]
 
-# Workflow Git
-
 ## Table des matières
 1\. [Introduction](#1.introduction)  
 2\. [Liens](#2.liens)  
