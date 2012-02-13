@@ -1,4 +1,43 @@
+[[[Home]]][[[Workflow]]][Twgit]
+
 # Twgit
+
+## Table des matières
+1\. [Introduction](#1.introduction)  
+2\. [Installation](#2.installation)   
+&nbsp;&nbsp;&nbsp;&nbsp;2.1\. [Installation de twgit](#2.1.installation-twgit)  
+&nbsp;&nbsp;&nbsp;&nbsp;2.2\. [Auto-update](#2.2.auto-update)    
+&nbsp;&nbsp;&nbsp;&nbsp;2.3\. [Transition](#2.3.transition)  
+3\. [Aide](#3.aide)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.1\. [Installation de twgit](#3.1.aide-contextuelle)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.2\. [Coloration syntaxique](#3.2.coloration-syntaxique)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.3\. [Auto-complétion](#3.3.auto-completion)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.4\. [Logs](#3.4.logs)  
+4\. [Lister les branches](#4.lister-les-branches)  
+&nbsp;&nbsp;&nbsp;&nbsp;4.1\. [Lister les features](#4.1.lister-les-features)  
+&nbsp;&nbsp;&nbsp;&nbsp;4.2\. [Lister les releases](#4.2.lister-les-releases)  
+&nbsp;&nbsp;&nbsp;&nbsp;4.3\. [Lister les tags](#4.3.lister-les-tags)  
+&nbsp;&nbsp;&nbsp;&nbsp;4.4\. [Lister les hotfixes](#4.4.lister-les-hotfixes)  
+5\. [Créer une branche](#5.creer-une-branche)  
+&nbsp;&nbsp;&nbsp;&nbsp;5.1\. [Créer une feature](#5.1.creer-une-feature)  
+&nbsp;&nbsp;&nbsp;&nbsp;5.2\. [Créer un hotfix](#5.2.creer-un-hotfix)  
+&nbsp;&nbsp;&nbsp;&nbsp;5.3\. [Créer une release](#5.3.creer-une-release)  
+6\. [Fusionner/clôturer une branche](#6.fusionner-branche)  
+&nbsp;&nbsp;&nbsp;&nbsp;6.1\. [Fusionner une feature dans la release](#6.1.fusionner-feature-dans-release)  
+&nbsp;&nbsp;&nbsp;&nbsp;6.2\. [Fusionner/clôturer un hotfix](#6.2.fusionner-hotfix)  
+&nbsp;&nbsp;&nbsp;&nbsp;6.3\. [Fusionner/clôturer une release](#6.3.fusionner-release)  
+7\. [Supprimer une branche](#7.supprimer-branche)  
+&nbsp;&nbsp;&nbsp;&nbsp;7.1\. [Supprimer une feature](#7.1.supprimer-feature)  
+&nbsp;&nbsp;&nbsp;&nbsp;7.2\. [Supprimer un hotfix](#7.2.supprimer-hotfix)  
+&nbsp;&nbsp;&nbsp;&nbsp;7.3\. [Supprimer une release](#7.3.supprimer-release)  
+8\. [Exemples](#8.exemples)  
+&nbsp;&nbsp;&nbsp;&nbsp;8.1\. [Travailler sur une feature](#8.1.travailler-sur-feature)  
+&nbsp;&nbsp;&nbsp;&nbsp;8.2\. [Un tag empêche de clôturer une release](#8.2.tag-empeche-cloturer-release)  
+&nbsp;&nbsp;&nbsp;&nbsp;8.3\. [Fusionner une feature dans une release](#8.3.fusionner-feature-dans-release)  
+
+<a name="1.introduction"></a>
+
+## 1\. Introduction
 
 Afin de simplifier au maximum l'utilisation du nouveau workflow, un nouvel outil nommé **twgit** (Twenga git) a été développé sous licence [Creative Commons Attribution-NonCommercial-ShareAlike 3.0](http://creativecommons.org/licenses/by-nc-sa/3.0/), sur une architecture similaire à celle de [git-flow](https://github.com/nvie/gitflow).
 Le code source est hébergé sur Github : [https://github.com/Twenga/twgit](https://github.com/Twenga/twgit).
@@ -35,6 +74,7 @@ Où `<name>` est une chaîne libre sans espace, et `<version>` est par défaut u
 
 ![](img/note_important.png)
 Prérequis :
+
 * bash v4 minimum (2009),
 * git v1.7.2 minimum (2010).
 
