@@ -1,7 +1,5 @@
 [ [[Home]] ][ [[Workflow]] ][ Twgit ]
 
-# Twgit
-
 ## Table des matières
 1\. [Introduction](#1.introduction)  
 2\. [Installation](#2.installation)   
