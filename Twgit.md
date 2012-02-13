@@ -64,13 +64,13 @@ Où `<name>` est une chaîne libre sans espace, et `<version>` est par défaut u
 
 À chaque fois qu'une commande twgit nécessite la saisie d'un nom de branche, celui-ci doit être entré **sans son préfixe**.
 
-<a name="1.installation"></a>
+<a name="2.installation"></a>
 
-## 1\. Installation
+## 2\. Installation
 
-<a name="1.1.installation-twgit"></a>
+<a name="2.1.installation-twgit"></a>
 
-### 1.1\. Installation de twgit
+### 2.1\. Installation de twgit
 
 ![](img/note_important.png)
 Prérequis :
@@ -105,9 +105,9 @@ Si l'on en vient à créer le fichier "`/usr/local/bin/twgit`" à la main, alors
 * remplacer "`${ROOT_DIR}`" par le répertoire d'installation
 * Ouvrir une nouvelle session pour recharger les scripts d'autocomplétion bash, ou recharger "`.bashrc`".
 
-<a name="1.2.auto-update"></a>
+<a name="2.2.auto-update"></a>
 
-### 1.2\. Auto-update
+### 2.2\. Auto-update
 
 Twgit bénéficie d'un mécanisme de mise à jour **semi-automatique**. Ceci est d'autant plus intéressant que l'outil est jeune...
 
@@ -121,9 +121,9 @@ Dans le cas contraire, twgit propose à l'utilisateur la mise à jour :
 
 ![](img/bash_twgit_autoupdate2.png)
 
-<a name="1.3.transition"></a>
+<a name="2.3.transition"></a>
 
-### 1.3\. Transition
+### 2.3\. Transition
 
 Voici la traduction du [Processus de transition](#transition) présenté plus haut en instructions git :
 
@@ -154,13 +154,13 @@ git push origin :[old_name]
 git merge --no-ff stable
 ```
 
-<a name="2.aide"></a>
+<a name="3.aide"></a>
 
-## 2\. Aide
+## 3\. Aide
 
-<a name="2.1.aide-contextuelle"></a>
+<a name="3.1.aide-contextuelle"></a>
 
-### 2.1\. Aide contextuelle
+### 3.1\. Aide contextuelle
 
 Sur le même modèle que git, twgit emporte une aide contextuelle **à chaque niveau**.
 Aide principale :
@@ -171,9 +171,9 @@ Aide de la commande release :
 
 ![](img/bash_twgit_release.png)
 
-<a name="2.2.coloration-syntaxique"></a>
+<a name="3.2.coloration-syntaxique"></a>
 
-### 2.2\. Coloration syntaxique
+### 3.2\. Coloration syntaxique
 
 Une coloration syntaxique cohérente sur l'ensemble de l'application a été mise en place et doit permettre d'identifier rapidement :
 
@@ -187,9 +187,9 @@ Une coloration syntaxique cohérente sur l'ensemble de l'application a été mis
 * une vérification interne : ![](img/bash_twgit_coloration_verif.png)
 * une commande git lancée par twgit : ![](img/bash_twgit_coloration_cmd_git.png)
 
-<a name="2.3.auto-completion"></a>
+<a name="3.3.auto-completion"></a>
 
-### 2.3\. Auto-complétion
+### 3.3\. Auto-complétion
 
 L'auto-complétion (double touche "tab") est présente aux différents niveaux (commande, action, références) :
 
@@ -199,22 +199,22 @@ L'auto-complétion (double touche "tab") est présente aux différents niveaux (
 
 ![](img/bash_twgit_autocomplete3.png)
 
-<a name="2.4.logs"></a>
+<a name="3.4.logs"></a>
 
-### 2.4\. Logs
+### 3.4\. Logs
 
 Twgit log systématiquement toute activité dans 2 fichiers :
 
 * les erreurs applicatives dans `$TWGIT_HISTORY_ERROR_PATH`, défini par défaut à `$TWGIT_ROOT_DIR/.history.error`,
 * tout le reste dans `$TWGIT_HISTORY_LOG_PATH`, défini par défaut à `$TWGIT_ROOT_DIR/.history.log`.
 
-<a name="3.lister-les-branches"></a>
+<a name="4.lister-les-branches"></a>
 
-## 3\. Lister les branches
+## 4\. Lister les branches
 
-<a name="3.1.lister-les-features"></a>
+<a name="4.1.lister-les-features"></a>
 
-### 3.1\. Lister les features
+### 4.1\. Lister les features
 
 Liste les features, avec le sujet **Redmine** du ticket associé, en les catégorisant :
 
@@ -236,9 +236,9 @@ Il est possible d'obtenir un affichage plus compact avec l'option `-c` :
 
 ![](img/bash_twgit_feature_list2.png)
 
-<a name="3.2.lister-les-releases"></a>
+<a name="4.2.lister-les-releases"></a>
 
-### 3.2\. Lister les releases
+### 4.2\. Lister les releases
 
 Une seule release en cours est autorisée à la fois (twgit s'en assure et affichera au besoin un warning).
 Et comme les releases qualifiées sont fusionnées à la stable puis supprimées, la liste des releases se cantonne à afficher l'éventuelle release en cours.
@@ -271,30 +271,30 @@ Ainsi si une feature **a** est mergée dans une feature **b** et si **b** est en
 
 ![](img/release_list.png)
 
-<a name="3.3.lister-les-tags"></a>
+<a name="4.3.lister-les-tags"></a>
 
-### 3.3\. Lister les tags
+### 4.3\. Lister les tags
 
 Liste les 5 derniers tags.
 
 ![](img/bash_twgit_tag_list.png)
 
-<a name="3.4.lister-les-hotfixes"></a>
+<a name="4.4.lister-les-hotfixes"></a>
 
-### 3.4\. Lister les hotfixes
+### 4.4\. Lister les hotfixes
 
 Un seul hotfix en cours est autorisée à la fois (twgit s'en assure et affichera au besoin un warning).
 Et comme les hotfixes finis sont fusionnés à la stable puis supprimés, la liste des hotfixes se cantonne à afficher l'éventuel hotfix en cours.
 
 ![](img/bash_twgit_hotfix_list.png)
 
-<a name="4.creer-une-branche"></a>
+<a name="5.creer-une-branche"></a>
 
-## 4\. Créer une branche
+## 5\. Créer une branche
 
-<a name="4.1.creer-une-feature"></a>
+<a name="5.1.creer-une-feature"></a>
 
-### 4.1\. Créer une feature
+### 5.1\. Créer une feature
 
 **Permet :**
 
@@ -326,9 +326,9 @@ Fournir comme nom soit un numéro de ticket Redmine (simple ou ticket parent), p
 
 ![](img/bash_twgit_feature_start.png)
 
-<a name="4.2.creer-un-hotfix"></a>
+<a name="5.2.creer-un-hotfix"></a>
 
-### 4.2\. Créer un hotfix
+### 5.2\. Créer un hotfix
 
 **Permet :**
 
@@ -360,9 +360,9 @@ Si la version du tag est : `major.minor.revision`, alors celle du hotfix sera : 
 
 ![](img/bash_twgit_hotfix_start.png)
 
-<a name="4.3.creer-une-release"></a>
+<a name="5.3.creer-une-release"></a>
 
-### 4.3\. Créer une release
+### 5.3\. Créer une release
 
 **Permet :**
 
@@ -405,13 +405,13 @@ Il est également possible de donner un nom quelconque à une release.
 Il est possible de réinitialiser la release courante en appelant : `twgit release reset`.
 Cette commande la supprime avant de la créer à nouveau, vierge de toute feature.
 
-<a name="5.fusionner-branche"></a>
+<a name="6.fusionner-branche"></a>
 
-## 5\. Fusionner/clôturer une branche
+## 6\. Fusionner/clôturer une branche
 
-<a name="5.1.fusionner-feature-dans-release"></a>
+<a name="6.1.fusionner-feature-dans-release"></a>
 
-### 5.1\. Fusionner une feature dans la release
+### 6.1\. Fusionner une feature dans la release
 
 Permet de merger une feature dans la release en cours.
 
@@ -436,9 +436,9 @@ git push $TWGIT_ORIGIN $release_fullname
 
 Commande : `twgit feature merge-into-release <featurename>`.
 
-<a name="5.2.fusionner-hotfix"></a>
+<a name="6.2.fusionner-hotfix"></a>
 
-### 5.2\. Fusionner/clôturer un hotfix
+### 6.2\. Fusionner/clôturer un hotfix
 
 Permet de clôturer le hotfix en cours en le fusionnant à la branche stable et en créant un tag associé.
 La branche du hotfix sera supprimée en fin de processus.
@@ -461,9 +461,9 @@ La branche du hotfix sera supprimée en fin de processus.
 
 ![](img/bash_twgit_hotfix_finish.png)
 
-<a name="5.3.fusionner-release"></a>
+<a name="6.3.fusionner-release"></a>
 
-### 5.3\. Fusionner/clôturer une release
+### 6.3\. Fusionner/clôturer une release
 
 Permet de clôturer la release en cours en la fusionnant à la branche stable et en créant un tag associé.
 Toutes les branches des features associées à la release seront supprimées en fin de processus.
@@ -492,9 +492,9 @@ La branche de la release sera supprimée en fin de processus.
 
 ![](img/bash_twgit_release_finish.png)
 
-<a name="6.supprimer-branche"></a>
+<a name="7.supprimer-branche"></a>
 
-## 6\. Supprimer une branche
+## 7\. Supprimer une branche
 
 ![](img/note_note.png)
 Afin de réduire le risque de mauvaise manipulation lors de la suppression d'une branche :
@@ -502,9 +502,9 @@ Afin de réduire le risque de mauvaise manipulation lors de la suppression d'une
 * l'auto-complétion a été désactivée sur cette action
 * le nom de la branche est toujours obligatoire même s'il est déductible dans les cas hotfix et release.
 
-<a name="6.1.supprimer-feature"></a>
+<a name="7.1.supprimer-feature"></a>
 
-### 6.1\. Supprimer une feature
+### 7.1\. Supprimer une feature
 
 Permet de supprimer la feature spécifiée, à la fois localement et sur le dépôt distant.
 
@@ -519,9 +519,9 @@ Permet de supprimer la feature spécifiée, à la fois localement et sur le dép
 
 ![](img/bash_twgit_feature_remove.png)
 
-<a name="6.2.supprimer-hotfix"></a>
+<a name="7.2.supprimer-hotfix"></a>
 
-### 6.2\. Supprimer un hotfix
+### 7.2\. Supprimer un hotfix
 
 Permet de supprimer le hotfix spécifié, à la fois localement et sur le dépôt distant.
 
@@ -536,9 +536,9 @@ Permet de supprimer le hotfix spécifié, à la fois localement et sur le dépô
 
 ![](img/bash_twgit_hotfix_remove.png)
 
-<a name="6.3.supprimer-release"></a>
+<a name="7.3.supprimer-release"></a>
 
-### 6.3\. Supprimer une release
+### 7.3\. Supprimer une release
 
 Permet de supprimer la release spécifiée, à la fois localement et sur le dépôt distant.
 
@@ -553,16 +553,16 @@ Permet de supprimer la release spécifiée, à la fois localement et sur le dép
 
 ![](img/bash_twgit_release_remove.png)
 
-<a name="7.exemples"></a>
+<a name="8.exemples"></a>
 
-## 7\. Exemples
+## 8\. Exemples
 
 ![](img/note_important.png)
 TODO à étoffer...
 
-<a name="7.1.travailler-sur-feature"></a>
+<a name="8.1.travailler-sur-feature"></a>
 
-### 7.1\. Travailler sur une feature
+### 8.1\. Travailler sur une feature
 
 Qu'elle soit nouvelle ou non, locale ou distante :
 
@@ -578,9 +578,9 @@ git commit -am '[msg]'
 git push
 ```
 
-<a name="7.2.tag-empeche-cloturer-release"></a>
+<a name="8.2.tag-empeche-cloturer-release"></a>
 
-### 7.2\. Un tag empêche de clôturer une release
+### 8.2\. Un tag empêche de clôturer une release
 
 Si vous avez à l'exécution de la commande `twgit release finish` un message d'erreur du genre :
 
@@ -597,9 +597,9 @@ git merge --no-ff v1.1.8
 git push
 ```
 
-<a name="7.3.fusionner-feature-dans-release"></a>
+<a name="8.3.fusionner-feature-dans-release"></a>
 
-### 7.3\. Fusionner une feature dans une release
+### 8.3\. Fusionner une feature dans une release
 
 Twgit propose désormais d'**automatiser** cette étape : `twgit feature merge-into-release xxxx`
 _cf._ [Fusionner/clôturer une branche](#fusionner_cloturer_une_branche)
