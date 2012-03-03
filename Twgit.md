@@ -7,7 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;2.2\. [Auto-update](#2.2.auto-update)    
 &nbsp;&nbsp;&nbsp;&nbsp;2.3\. [Transition](#2.3.transition)  
 3\. [Aide](#3.aide)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.1\. [Installation de twgit](#3.1.aide-contextuelle)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.1\. [Aide contextuelle](#3.1.aide-contextuelle)  
 &nbsp;&nbsp;&nbsp;&nbsp;3.2\. [Coloration syntaxique](#3.2.coloration-syntaxique)  
 &nbsp;&nbsp;&nbsp;&nbsp;3.3\. [Auto-complétion](#3.3.auto-completion)  
 &nbsp;&nbsp;&nbsp;&nbsp;3.4\. [Logs](#3.4.logs)  
