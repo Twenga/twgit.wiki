@@ -73,35 +73,28 @@ Où `<name>` est une chaîne libre sans espace, et `<version>` est par défaut u
 ![](img/note_important.png)
 Prérequis :
 
-* bash v4 minimum (2009),
-* git v1.7.2 minimum (2010).
+* bash v4 minimum _(2009)_,
+* git v1.7.2 minimum _(2010)_.
+
+Dans le répertoire de votre choix, par exemple `~/twgit`:
+
+```bash
+git clone git@github.com:Twenga/twgit.git .
+sudo make install
+```
 
 ![](img/note_note.png)
-Si ce n'est déjà le cas vous pouvez personnaliser votre prompt Bash pour qu'il remonte des informations Git lorsque l'on se trouve à l'intérieur de dépôts : _cf._ [Des informations Git dans son prompt](http://blog.kdecherf.com/2010/11/13/des-informations-git-dans-son-prompt/).
+Si ce n'est déjà le cas, le `Makefile` vous permettra de personnaliser votre prompt Bash pour qu'il remonte des informations Git lorsque l'on se trouve à l'intérieur de dépôts : _cf._ [Des informations Git dans son prompt](http://blog.kdecherf.com/2010/11/13/des-informations-git-dans-son-prompt/).
 
 ![](img/prompt_git.png)
 
 
-* Récupérer le code (vous pouvez l'installer où bon vous semble) : `git clone git@github.com:Twenga/twgit.git ~/twgit`
-  * Si vous avez le droit à un "`-bash: git: command not found`", alors il faut d'abord installer le client git sur votre environnement. Par exemple, sur Ubuntu : `sudo apt-get install git`
-  * Si l'on vous demande un mot de passe que vous ne possédez pas (celui de l'utilisateur git), c'est qu'il faut ajouter/générer votre clé SSH sur Github : [Account Settings](https://github.com/account/ssh)
-* Se mettre sur la branche stable du dépôt : `cd ~/twgit; git checkout --track -b stable origin/stable`
-* Exécuter son installeur : `cd ~/twgit; sudo make install`
-  * Si vous avez le droit à un "`-bash: make: command not found`", alors il faut d'abord installer la commande `make`, présente dans le package "build-essential".
-  * Si vous avez : "`make: « install » est à jour.`", alors il y a un problème de synchronisation d'horloge et il faut forcer l'install : `sudo make install %%--%%always-make`
-  * Pour le cas où, voici ce que fait l'installeur :
+**Résolution des éventuels problèmes :**
 
-```bash
-echo '#!/bin/bash' > /usr/local/bin/twgit
-echo '/bin/bash \"'${ROOT_DIR}'/twgit\" $@' >> /usr/local/bin/twgit
-chmod 0755 /usr/local/bin/twgit
-sudo ln -s ${ROOT_DIR}/install/.bash_completion /etc/bash_completion.d/twgit
-```
+* Si vous avez le droit à un "`-bash: git: command not found`" lors du `git clone`, alors il faut d'abord installer le client git sur votre environnement. Par exemple, sur Ubuntu : `sudo apt-get install git`.
+* Si l'on vous demande un mot de passe que vous ne possédez pas (celui de l'utilisateur git), c'est qu'il faut ajouter/générer votre clé SSH sur Github : [Account Settings](https://github.com/account/ssh).
+* Si vous avez le droit à un "`-bash: make: command not found`" lors du `make install`, alors il faut d'abord installer la commande `make`, présente dans le package "build-essential".
 
-![](img/note_note.png)
-Si l'on en vient à créer le fichier "`/usr/local/bin/twgit`" à la main, alors :
-* remplacer "`${ROOT_DIR}`" par le répertoire d'installation
-* Ouvrir une nouvelle session pour recharger les scripts d'autocomplétion bash, ou recharger "`.bashrc`".
 
 <a name="2.2.auto-update"></a>
 
