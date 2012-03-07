@@ -191,7 +191,7 @@ Faut-il vraiment prendre la peine de traiter les tickets triviaux genre "_correc
 Ne pourrait-on les gérer comme des [hotfixes](#3.7.hotfix) ?
 
 C'est tentant...
-Mais si l'on a choisi Git à la place de SVN, et dit adieux aux numéros de commits intuitifs, aux droits sur les branches, aux commits multi-branches, aux plugins matures pour IDE, etc. c'est aussi parce que son gros point fort en sus de la décentralisation est sa gestion des branches !
+Mais l'un des points forts de Git est sa gestion des branches !
 En effet sous Git :
 
 * créer une branche est simple et rapide, et l'enchaînement des 2 ou 3 commandes pour en créer une distante et l'importer en local pourrait tout a fait faire l'objet d'un script (si ce n'est déjà fait) ;
