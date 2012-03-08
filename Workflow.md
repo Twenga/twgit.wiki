@@ -232,10 +232,10 @@ Le site [nvie.com](http://nvie.com/) propose un autre modèle de développement 
 
 Analyse :
 
-* (+) Pour faciliter l'usage de cette approche, un ensemble de scripts a été développé : [git-flow](https://github.com/nvie/gitflow). Nous allons faire de même.
+* (+) Pour faciliter l'usage de cette approche, un ensemble de scripts a été développé : [git-flow](https://github.com/nvie/gitflow).
 * (–) Les branches "feature for future release" peuvent bénéficier de l'intégration continue de manière **isolée**, mais si l'on souhaite aller plus loin et en bénéficier dans un contexte **général** où le code de cette feature serait testé **avec** le code des autres features, alors c'est impossible tant que les releases précédant celles pour lesquelles ces features sont destinées ne sont pas validées, taguées et mergées avec "master" et "develop".
 * (+/–) Les branches "feature" et "feature for future release" sont créées à partir de la branche dev : le code servant à leur création est plus récent que celui du dernier tag, mais non garanti stable, ce qui peut ralentir le développement à cause de bugs/instabilités (parfois lourdement car la personne confrontée au bug n'a pas forcément la connaissance du code concerné).
-* (+) Il faudra nous aussi proposer une convention de nommage des branches.
+* (+) La convention de nommage des branches contribue à la simplicité du workflow.
 * (–) Les branches "features" n'existent que dans les dépôt locaux de dev (je cite : "Feature branches typically exist in developer repos only, not in origin."), tandis que nous nous souhaitons les avoir _in fine_ également dans celui distant pour permettre le choix des tickets pour la prochaine release. Cela explique le fait que les scripts git-flow ne savent pas gérer les features sur le dépôt distant.
 * (–) Si une release est non viable (feature immature, merge des features instable), nous sommes obligés de corriger le problème : pas moyen de fermer cette release pour en créer une autre avec un sous-ensemble des features précédemment sélectionnées et laisser la correction pour la release suivante (_cf._ [Release non viable](#3.4.release-non-viable)).
 * (+) Si le développement d'une feature dure, les développeurs sont incités à merger régulièrement la branche dev dans leur fetaure.
