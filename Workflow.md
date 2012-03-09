@@ -69,7 +69,7 @@ Les cas étudiés par la suite tiennent compte de ce paramètre et dans la prati
 ![](img/note_note.png)
 Dans cette approche **la branche d'intégration continue est optionnelle** : elle n'est pas nécessaire à la mise en place de cette nouvelle approche et pourra arriver dans un second temps...
 Sa raison d'être est la détection potentielle d'erreurs avant la création de chaque nouvelle release.
-Ceci n'empêche pas les branches releases et la stable d'être sous intégration continue par ailleurs.
+**Dans tous les cas les branches releases et la stable sont sous intégration continue.**
 
 <a name="3.2.erreur-sur-ic"></a>
 
@@ -134,7 +134,9 @@ Deux solutions :
 
 ![](img/redmine_abandonne_2.png)
 
-* Soit le _contre-commit_ semble trop compliqué, et alors nous allons stopper l'utilisation de cette branche d'intégration continue (étape `b'` du schéma ci-dessous), pour en ouvrir une nouvelle à partir du plus récent point stable (branche `IC2`, étape `c`). Toutes les features non encore incluses dans une release (comme ici `F2`) doivent ensuite être mergées sur cette nouvelle branche (étape `d`). Les autres features non abandonnées sont forcément présentes dans le dernier point stable, source de la nouvelle branche d'intégration continue.
+* Soit le _contre-commit_ semble trop compliqué, et alors nous allons stopper l'utilisation de cette branche d'intégration continue (étape `b'` du schéma ci-dessous), pour en ouvrir une nouvelle à partir du plus récent point stable (branche `IC2`, étape `c`).
+Toutes les features non encore incluses dans une release (comme ici `F2`) doivent ensuite être mergées sur cette nouvelle branche (étape `d`).
+On peut se permettre de ne pas le faire pour les features présentes dans l'éventuelle release en cours, car d'une part la release est sous intégration continue, et d'autre part toute feature postérieure à cette release reportera les évolutions sur `CI`.
 
 ![](img/redmine_abandonne.png)
 
