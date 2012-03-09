@@ -5,7 +5,7 @@
 2\. [Liens](#2.liens)  
 3\. [Proposition](#3.proposition)  
 &nbsp;&nbsp;&nbsp;&nbsp;3.1\. [Nouvel usage](#3.1.nouvel-usage)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.2\. [Erreur sur IC](#3.2.erreur-sur-ic)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.2\. [Erreur sur CI](#3.2.erreur-sur-ci)  
 &nbsp;&nbsp;&nbsp;&nbsp;3.3\. [Erreur sur release](#3.3.erreur-sur-release)  
 &nbsp;&nbsp;&nbsp;&nbsp;3.4\. [Release non viable](#3.4.release-non-viable)  
 &nbsp;&nbsp;&nbsp;&nbsp;3.5\. [Feature réalisée mais abandonnée](#3.5.feature-abandonnee)  
@@ -48,11 +48,11 @@ Ce workflow a pour particularités :
 Nous souhaitons la présence d'une **branche stable** (en noir sur le schéma ci-dessous).
 L'idée est que seules les **releases** (en bleu sur le schéma) testées et approuvées peuvent être mergées dessus.
 
-Dans cette nouvelle approche chaque **feature** (ticket Redmine ou sous-projet Redmine, _cf._ sections [Sous-projet](#3.8.sous-projets) et [Ticket trivial](#3.9.ticket-trivial)) donne toujours lieu à la création d'une branche qui lui est propre (`F1` et `F2` en orange sur le schéma), branche toujours issue du dernier point stable. Mais une fois les tickets résolus, les branches correspondantes sont systématiquement mergées par le développeur sur la branche d'intégration continue (`IC`, en vert sur le schéma, étapes `a` et `b`).
+Dans cette nouvelle approche chaque **feature** (ticket Redmine ou sous-projet Redmine, _cf._ sections [Sous-projet](#3.8.sous-projets) et [Ticket trivial](#3.9.ticket-trivial)) donne toujours lieu à la création d'une branche qui lui est propre (`F1` et `F2` en orange sur le schéma), branche toujours issue du dernier point stable. Mais une fois les tickets résolus, les branches correspondantes sont systématiquement mergées par le développeur sur la branche d'intégration continue (`CI`, en vert sur le schéma, étapes `a` et `b`).
 Des tests unitaires à venir pourront ainsi s'assurer de la qualité et de la compatibilité des features.
 Cela doit permettre d'identifier un maximum de problèmes **avant** l'initialisation d'une nouvelle release et de gagner ainsi un temps précieux.
 
-**Après** merge sur la branche `IC`, **les features retenues** pour constituer la nouvelle release seront mergées sur cette dernière (étape `c` du schéma).
+**Après** merge sur la branche `CI`, **les features retenues** pour constituer la nouvelle release seront mergées sur cette dernière (étape `c` du schéma).
 
 Une fois la release qualifée, elle est taguée et mergée sur la branche stable (étape `d` du schéma).
 Le workflow est prêt pour une nouvelle itération.
@@ -62,8 +62,8 @@ Les cas étudiés plus loin ont pour objectif de proposer des solutions aux prob
 ![](img/nouvel_usage.png)
 
 ![](img/note_important.png)
-Il est important de noter qu'il faut impérativement contenir la divergence entre la branche `IC` et la branche stable afin que les tests unitaires reflètent le plus possible les releases potentielles.
-**`IC` peut être vue comme la release contenant toutes les fonctionnalités.**
+Il est important de noter qu'il faut impérativement contenir la divergence entre la branche `CI` et la branche stable afin que les tests unitaires reflètent le plus possible les releases potentielles.
+**`CI` peut être vue comme la release contenant toutes les fonctionnalités.**
 Les cas étudiés par la suite tiennent compte de ce paramètre et dans la pratique seul le cas [Feature réalisée mais abandonnée](#ticket_redmine_realise_mais_abandonne) laisse transparaître cette contrainte.
 
 ![](img/note_note.png)
@@ -71,15 +71,15 @@ Dans cette approche **la branche d'intégration continue est optionnelle** : ell
 Sa raison d'être est la détection potentielle d'erreurs avant la création de chaque nouvelle release.
 **Dans tous les cas les branches releases et la stable sont sous intégration continue.**
 
-<a name="3.2.erreur-sur-ic"></a>
+<a name="3.2.erreur-sur-ci"></a>
 
-### 3.2\. Erreur sur IC
+### 3.2\. Erreur sur CI
 
 Une feature est créée à partir du dernier point stable (étape `a` du schéma ci-dessous).
 Après développement elle est mergée sur la branche d'intégration continue (étape `b`).
 Comment réagir si après ce commit une erreur est détectée par le processus d'intégration continue ?
 
-La solution consiste à reprendre le développement de la ou les features incriminées (étape `c`), puis de merger à nouveau sur IC (étape `d`).
+La solution consiste à reprendre le développement de la ou les features incriminées (étape `c`), puis de merger à nouveau sur `CI` (étape `d`).
 S'il n'y a plus d'erreur et que la feature est retenue pour la prochaine release, nous pouvons la merger avec la branche idoine (étape `e`).
 
 ![](img/erreur_sur_ic.png)
@@ -88,7 +88,7 @@ S'il n'y a plus d'erreur et que la feature est retenue pour la prochaine release
 
 ### 3.3\. Erreur sur release
 
-Plusieurs features sont réalisées et mergées sur la branche IC (étape `a` du schéma ci-dessous).
+Plusieurs features sont réalisées et mergées sur la branche `CI` (étape `a` du schéma ci-dessous).
 Comme aucune erreur n'a été détectée, les features choisies pour la nouvelle release sont mergées sur cette dernière (étape `b`).
 Comment réagir si l'on s'aperçoit d'un bug ou d'un problème d'intégration sur celle-ci ?
 
@@ -106,14 +106,14 @@ Le workflow est prêt pour une nouvelle itération.
 
 ### 3.4\. Release non viable
 
-Des features créées à partir du dernier point stable sont mergées sur `IC`, puis sur la nouvelle branche de release (étape `a` du schéma ci-dessous).
+Des features créées à partir du dernier point stable sont mergées sur `CI`, puis sur la nouvelle branche de release (étape `a` du schéma ci-dessous).
 Comment réagir s'il apparaît que pour des raisons d'incompatiblité ou d'un manque de maturité des développements (ici la feature `F2`) la release s'avère non viable (étape `b`) ?
 
 La solution passe par la fermeture de la branche `release 1` (étape `b`), puis par la création d'une nouvelle release (étape `c`) qui ne contiendra qu'un sous-ensemble des tickets sélectionnés pour la release précédente.
 Ici la feature `F2` est écartée et la `F1` est mergée à la nouvelle release (étape `d`).
 
 Une fois la release qualifée, elle est taguée et mergée à la branche `stable` (étape `e` du schéma).
-La branche `F2`, qui fait toujours partie de la branche `IC`, pourra être corrigée par la suite et embarquée dans la prochaine release.
+La branche `F2`, qui fait toujours partie de la branche `CI`, pourra être corrigée par la suite et embarquée dans la prochaine release.
 
 ![](img/release_non_viable.png)
 
@@ -124,17 +124,17 @@ La branche `F2`, qui fait toujours partie de la branche `IC`, pourra être corri
 Que faire pour contenir la divergence entre la branche d'intégration continue et la branche `stable` lorsque des features commitées sur cette première sont abandonnées ?
 
 C'est-à-dire qu'elles ne seront jamais incluses dans une release, et donc jamais incluses dans la branche `stable`.
-Si nous les laissons sur `IC`, les futures features devront être compatibles avec des fonctionnalités abandonnées, ce qui **n'est pas efficient**.
-`IC` et `stable` commenceraient à diverger.
+Si nous les laissons sur `CI`, les futures features devront être compatibles avec des fonctionnalités abandonnées, ce qui **n'est pas efficient**.
+`CI` et `stable` commenceraient à diverger.
 
-Supposons qu'une feature `F1` mergée sur `IC` (étape `a` des 2 schémas ci-dessous) est déclarée abandonnée quelques temps plus tard.
+Supposons qu'une feature `F1` mergée sur `CI` (étape `a` des 2 schémas ci-dessous) est déclarée abandonnée quelques temps plus tard.
 Deux solutions :
 
-* Soit un _contre-commit_ est réalisable, c'est-à-dire qu'il est possible d'annuler les évolutions de la branche en reprennant son développement, auquel cas il suffit de la merger à nouveau sur `IC` (étape `b` du schéma ci-dessous).
+* Soit un _contre-commit_ est réalisable, c'est-à-dire qu'il est possible d'annuler les évolutions de la branche en reprennant son développement, auquel cas il suffit de la merger à nouveau sur `CI` (étape `b` du schéma ci-dessous).
 
 ![](img/redmine_abandonne_2.png)
 
-* Soit le _contre-commit_ semble trop compliqué, et alors nous allons stopper l'utilisation de cette branche d'intégration continue (étape `b'` du schéma ci-dessous), pour en ouvrir une nouvelle à partir du plus récent point stable (branche `IC2`, étape `c`).
+* Soit le _contre-commit_ semble trop compliqué, et alors nous allons stopper l'utilisation de cette branche d'intégration continue (étape `b'` du schéma ci-dessous), pour en ouvrir une nouvelle à partir du plus récent point stable (branche `CI2`, étape `c`).
 Toutes les features non encore incluses dans une release (comme ici `F2`) doivent ensuite être mergées sur cette nouvelle branche (étape `d`).
 On peut se permettre de ne pas le faire pour les features présentes dans l'éventuelle release en cours, car d'une part la release est sous intégration continue, et d'autre part toute feature postérieure à cette release reportera les évolutions sur `CI`.
 
@@ -148,7 +148,7 @@ Est-ce un problème si 2 features créées à partir du même dernier point stab
 
 Par exemple une feature `F1` fait évoluer une partie du _noyau_ tandis qu'une feature `F2` est lancée en parallèle pour un ajout de fonctionnalité se reposant sur cette même partie du noyau.
 
-* Le développeur en charge de `F2` peut choisir de réaliser son ticket sans se soucier de `F1`. Le second des 2 à merger sur `IC` et sur la prochaine release devra résoudre les conflits...
+* Le développeur en charge de `F2` peut choisir de réaliser son ticket sans se soucier de `F1`. Le second des 2 à merger sur `CI` et sur la prochaine release devra résoudre les conflits...
 * Que `F1` soit finie ou non, le développeur `F2` peut avoir l'envie de merger `F1` dans sa propre branche et ainsi pouvoir récupérer les avancées de `F1` ou effectuer des tests plus représentatifs sur son poste.
 
 ![](img/note_note.png)
@@ -161,10 +161,10 @@ Si la dépendance est prévisible et qu'il est possible de ne pas lancer ces 2 f
 Que faire si un bug **critique** passé à travers les tests arrive en prod ?
 
 Dans un premier cas de figure, hors phase de test d'une nouvelle release (le cas `a` du schéma ci-dessous), nous décidons de corriger en urgence le bug à l'aide d'un **hotfix**.
-Cela consiste à créer une branche dédiée à la correction de ce problème, pour ensuite la merger sur la branche `stable` en créant un nouveau tag, et ceci juste avant (cas `b`) ou juste après (cas `b'`) avoir mergé le fix sur `IC` : **ce choix dépend de l'urgence de la situation**, un compromis entre rapidité et fiabilité...
+Cela consiste à créer une branche dédiée à la correction de ce problème, pour ensuite la merger sur la branche `stable` en créant un nouveau tag, et ceci juste avant (cas `b`) ou juste après (cas `b'`) avoir mergé le fix sur `CI` : **ce choix dépend de l'urgence de la situation**, un compromis entre rapidité et fiabilité...
 
 Le second cas concerne le besoin de correctif pendant le test d'une release (cas `c`).
-Alors la branche de fix devra être mergée sur celle de la release en cours, puis sur `IC`.
+Alors la branche de fix devra être mergée sur celle de la release en cours, puis sur `CI`.
 Comme précédemment, le merge sur la branche `stable` pourra être effectué avant ou après ces merges selon l'urgence de la situation.
 
 ![](img/note_important.png)
