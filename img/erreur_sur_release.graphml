@@ -328,7 +328,7 @@
           <y:Path sx="0.0" sy="0.0" tx="-5.5234375" ty="98.10313326725901"/>
           <y:LineStyle color="#008000" type="line" width="3.0"/>
           <y:Arrows source="none" target="short"/>
-          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="24.953125" modelName="six_pos" modelPosition="thead" preferredPlacement="anywhere" ratio="0.5" textColor="#008000" visible="true" width="23.9072265625" x="413.4891357421875" y="-26.953141146803546">IC</y:EdgeLabel>
+          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="24.953125" modelName="six_pos" modelPosition="thead" preferredPlacement="anywhere" ratio="0.5" textColor="#008000" visible="true" width="23.9072265625" x="413.4891357421875" y="-26.953141146803546">CI</y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>

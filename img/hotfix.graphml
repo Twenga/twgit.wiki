@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:y="http://www.yworks.com/xml/graphml" xmlns:yed="http://www.yworks.com/xml/yed/3" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.yworks.com/xml/schema/graphml/1.1/ygraphml.xsd">
-  <!--Created by yFiles for Java HEAD-Current-->
+  <!--Created by yFiles for Java 2.8-->
   <key for="graphml" id="d0" yfiles.type="resources"/>
   <key for="port" id="d1" yfiles.type="portgraphics"/>
   <key for="port" id="d2" yfiles.type="portgeometry"/>
@@ -118,7 +118,7 @@
           <y:Geometry height="25.0" width="50.0" x="1203.7510000000002" y="763.0"/>
           <y:Fill color="#FFFF99" color2="#FFCC00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="18" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="29.640625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="16.0" x="17.0" y="-2.3203125">c</y:NodeLabel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="18" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="27.953125" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="16.896484375" x="16.5517578125" y="-1.4765625">c</y:NodeLabel>
         </y:GenericNode>
       </data>
     </node>
@@ -128,7 +128,7 @@
           <y:Geometry height="25.0" width="50.0" x="729.25" y="765.5"/>
           <y:Fill color="#FFFF99" color2="#FFCC00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="18" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="29.640625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="17.0107421875" x="16.49462890625" y="-2.3203125">a</y:NodeLabel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="18" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="27.953125" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="18.0302734375" x="15.98486328125" y="-1.4765625">a</y:NodeLabel>
         </y:GenericNode>
       </data>
     </node>
@@ -177,7 +177,7 @@
           <y:Geometry height="25.0" width="72.0" x="826.5669499999999" y="735.5"/>
           <y:Fill hasColor="false" transparent="false"/>
           <y:BorderStyle color="#FF0000" type="line" width="3.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="16" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="27.125" modelName="internal" modelPosition="c" textColor="#FF0000" visible="true" width="71.03125" x="0.484375" y="-1.0625">tag 1.0.1</y:NodeLabel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="16" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="25.625" modelName="internal" modelPosition="c" textColor="#FF0000" visible="true" width="88.0234375" x="-8.01171875" y="-0.3125">tag 1.0.1</y:NodeLabel>
         </y:GenericNode>
       </data>
     </node>
@@ -213,7 +213,7 @@
           <y:Geometry height="25.0" width="50.0" x="800.4419499999999" y="765.5"/>
           <y:Fill color="#FFFF99" color2="#FFCC00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="18" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="29.640625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="17.0107421875" x="16.49462890625" y="-2.3203125">b</y:NodeLabel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="18" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="27.953125" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="18.42578125" x="15.787109375" y="-1.4765625">b</y:NodeLabel>
         </y:GenericNode>
       </data>
     </node>
@@ -223,7 +223,7 @@
           <y:Geometry height="25.0" width="50.0" x="880.4419499999999" y="765.5"/>
           <y:Fill color="#FFFF99" color2="#FFCC00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="18" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="29.640625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="20.447265625" x="14.7763671875" y="-2.3203125">b'</y:NodeLabel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="18" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="27.953125" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="23.3740234375" x="13.31298828125" y="-1.4765625">b'</y:NodeLabel>
         </y:GenericNode>
       </data>
     </node>
@@ -272,7 +272,7 @@
           <y:Geometry height="25.0" width="72.0" x="1374.3755" y="735.5"/>
           <y:Fill hasColor="false" transparent="false"/>
           <y:BorderStyle color="#3366FF" type="line" width="3.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="16" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="27.125" modelName="internal" modelPosition="c" textColor="#3366FF" visible="true" width="71.03125" x="0.484375" y="-1.0625">tag 1.1.0</y:NodeLabel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="16" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="25.625" modelName="internal" modelPosition="c" textColor="#3366FF" visible="true" width="88.0234375" x="-8.01171875" y="-0.3125">tag 1.1.0</y:NodeLabel>
         </y:GenericNode>
       </data>
     </node>
@@ -282,7 +282,7 @@
           <y:Geometry height="25.0" width="72.0" x="1258.81795" y="735.5"/>
           <y:Fill hasColor="false" transparent="false"/>
           <y:BorderStyle color="#FF0000" type="line" width="3.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="16" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="27.125" modelName="internal" modelPosition="c" textColor="#FF0000" visible="true" width="71.03125" x="0.484375" y="-1.0625">tag 1.0.2</y:NodeLabel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" configuration="CroppingLabel" fontFamily="Dialog" fontSize="16" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="25.625" modelName="internal" modelPosition="c" textColor="#FF0000" visible="true" width="88.0234375" x="-8.01171875" y="-0.3125">tag 1.0.2</y:NodeLabel>
         </y:GenericNode>
       </data>
     </node>
@@ -292,7 +292,7 @@
           <y:Path sx="0.0" sy="0.0" tx="-5.5234375" ty="-92.92430282972121"/>
           <y:LineStyle color="#000000" type="line" width="3.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="26.0517578125" modelName="six_pos" modelPosition="thead" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="56.0224609375" x="66.47900390625" y="-28.015994164180142">stable</y:EdgeLabel>
+          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="24.953125" modelName="six_pos" modelPosition="thead" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="66.7275390625" x="55.77392578125" y="-26.92312477983114">stable</y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -303,7 +303,7 @@
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#3366FF" type="line" width="3.0"/>
           <y:Arrows source="none" target="none"/>
-          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="26.0517578125" modelName="six_pos" modelPosition="ttail" preferredPlacement="anywhere" ratio="0.5" textColor="#3366FF" visible="true" width="66.0595703125" x="40.9412166015627" y="1.8462652412816851">release</y:EdgeLabel>
+          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="24.953125" modelName="six_pos" modelPosition="ttail" preferredPlacement="anywhere" ratio="0.5" textColor="#3366FF" visible="true" width="78.53125" x="28.4695369140627" y="1.893096518888001">release</y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -328,7 +328,7 @@
           </y:Path>
           <y:LineStyle color="#FF6600" type="line" width="3.0"/>
           <y:Arrows source="none" target="none"/>
-          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="26.0517578125" modelName="six_pos" modelPosition="stail" preferredPlacement="anywhere" ratio="0.5" textColor="#FF6600" visible="true" width="25.005859375" x="14.635150295350627" y="1.0">F1</y:EdgeLabel>
+          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="24.953125" modelName="six_pos" modelPosition="stail" preferredPlacement="anywhere" ratio="0.5" textColor="#FF6600" visible="true" width="28.8203125" x="14.122008384146284" y="1.0">F1</y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -364,7 +364,7 @@
           <y:Path sx="0.0" sy="0.0" tx="-5.5234375" ty="98.10313326725901"/>
           <y:LineStyle color="#008000" type="line" width="3.0"/>
           <y:Arrows source="none" target="short"/>
-          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="26.0517578125" modelName="six_pos" modelPosition="thead" preferredPlacement="anywhere" ratio="0.5" textColor="#008000" visible="true" width="22.0" x="216.0833740234375" y="-28.051773959303546">IC</y:EdgeLabel>
+          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="24.953125" modelName="six_pos" modelPosition="thead" preferredPlacement="anywhere" ratio="0.5" textColor="#008000" visible="true" width="23.9072265625" x="214.1761474609375" y="-26.953141146803546">CI</y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -435,7 +435,7 @@
           </y:Path>
           <y:LineStyle color="#FF0000" type="line" width="3.0"/>
           <y:Arrows source="none" target="none"/>
-          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="26.0517578125" modelName="six_pos" modelPosition="shead" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" visible="true" width="52.990234375" x="-54.46163736007452" y="1.0">hotfix</y:EdgeLabel>
+          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="24.953125" modelName="six_pos" modelPosition="shead" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" visible="true" width="63.396484375" x="-64.86788736007452" y="1.0">hotfix</y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -476,7 +476,7 @@
           </y:Path>
           <y:LineStyle color="#FF0000" type="line" width="3.0"/>
           <y:Arrows source="none" target="none"/>
-          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="26.0517578125" modelName="six_pos" modelPosition="tail" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" visible="true" width="52.990234375" x="11.17437744140625" y="36.176025390625">hotfix</y:EdgeLabel>
+          <y:EdgeLabel alignment="center" distance="2.0" fontFamily="Dialog" fontSize="18" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="24.953125" modelName="six_pos" modelPosition="tail" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" visible="true" width="63.396484375" x="5.97125244140625" y="36.176025390625">hotfix</y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
