@@ -240,4 +240,4 @@ Analyse :
 * (+) La convention de nommage des branches contribue à la simplicité du workflow.
 * (–) Les branches "features" n'existent que dans les dépôt locaux de dev (je cite : "Feature branches typically exist in developer repos only, not in origin."), tandis que nous nous souhaitons les avoir _in fine_ également dans celui distant pour permettre le choix des tickets pour la prochaine release. Cela explique le fait que les scripts git-flow ne savent pas gérer les features sur le dépôt distant.
 * (–) Si une release est non viable (feature immature, merge des features instable), nous sommes obligés de corriger le problème : pas moyen de fermer cette release pour en créer une autre avec un sous-ensemble des features précédemment sélectionnées et laisser la correction pour la release suivante (_cf._ [Release non viable](#3.4.release-non-viable)).
-* (+) Si le développement d'une feature dure, les développeurs sont incités à merger régulièrement la branche dev dans leur fetaure.
+* (+) Si le développement d'une feature dure, les développeurs sont incités à merger régulièrement la branche dev dans leur feature.
