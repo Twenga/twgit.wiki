@@ -1,20 +1,20 @@
 [ [[Home]] ][ Workflow ][ [[Twgit]] ]
 
 ## Table des matières
-1\. [Introduction](#1.introduction)
-2\. [Liens](#2.liens)
-3\. [Proposition](#3.proposition)
-&nbsp;&nbsp;&nbsp;&nbsp;3.1\. [Nouvel usage](#3.1.nouvel-usage)
-&nbsp;&nbsp;&nbsp;&nbsp;3.2\. [Erreur sur CI](#3.2.erreur-sur-ci)
-&nbsp;&nbsp;&nbsp;&nbsp;3.3\. [Erreur sur release](#3.3.erreur-sur-release)
-&nbsp;&nbsp;&nbsp;&nbsp;3.4\. [Release non viable](#3.4.release-non-viable)
-&nbsp;&nbsp;&nbsp;&nbsp;3.5\. [Feature réalisée mais abandonnée](#3.5.feature-abandonnee)
-&nbsp;&nbsp;&nbsp;&nbsp;3.6\. [Dépendance entre features en développement](#3.6.dependance-entre-features)
-&nbsp;&nbsp;&nbsp;&nbsp;3.7\. [Hotfix](#3.7.hotfix)
-&nbsp;&nbsp;&nbsp;&nbsp;3.8\. [Sous-projets](#3.8.sous-projets)
-&nbsp;&nbsp;&nbsp;&nbsp;3.9\. [Ticket trivial](#3.9.ticket-trivial)
-&nbsp;&nbsp;&nbsp;&nbsp;3.10\. [Transition](#3.10.transition)
-4\. [Autre proposition de workflow](#4.autre-proposition)
+1\. [Introduction](#1.introduction)  
+2\. [Liens](#2.liens)  
+3\. [Proposition](#3.proposition)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.1\. [Nouvel usage](#3.1.nouvel-usage)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.2\. [Erreur sur CI](#3.2.erreur-sur-ci)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.3\. [Erreur sur release](#3.3.erreur-sur-release)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.4\. [Release non viable](#3.4.release-non-viable)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.5\. [Feature réalisée mais abandonnée](#3.5.feature-abandonnee)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.6\. [Dépendance entre features en développement](#3.6.dependance-entre-features)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.7\. [Hotfix](#3.7.hotfix)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.8\. [Sous-projets](#3.8.sous-projets)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.9\. [Ticket trivial](#3.9.ticket-trivial)  
+&nbsp;&nbsp;&nbsp;&nbsp;3.10\. [Transition](#3.10.transition)  
+4\. [Autre proposition de workflow](#4.autre-proposition)  
 
 
 <a name="1.introduction"></a>
