@@ -1,20 +1,20 @@
 [ [[Home]] ][ Workflow ][ [[Twgit]] ]
 
 ## Table des matières
-1\. [Introduction](#1.introduction)  
-2\. [Liens](#2.liens)  
-3\. [Proposition](#3.proposition)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.1\. [Nouvel usage](#3.1.nouvel-usage)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.2\. [Erreur sur CI](#3.2.erreur-sur-ci)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.3\. [Erreur sur release](#3.3.erreur-sur-release)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.4\. [Release non viable](#3.4.release-non-viable)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.5\. [Feature réalisée mais abandonnée](#3.5.feature-abandonnee)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.6\. [Dépendance entre features en développement](#3.6.dependance-entre-features)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.7\. [Hotfix](#3.7.hotfix)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.8\. [Sous-projets](#3.8.sous-projets)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.9\. [Ticket trivial](#3.9.ticket-trivial)  
-&nbsp;&nbsp;&nbsp;&nbsp;3.10\. [Transition](#3.10.transition)  
-4\. [Autre proposition de workflow](#4.autre-proposition)  
+1\. [Introduction](#1.introduction)
+2\. [Liens](#2.liens)
+3\. [Proposition](#3.proposition)
+&nbsp;&nbsp;&nbsp;&nbsp;3.1\. [Nouvel usage](#3.1.nouvel-usage)
+&nbsp;&nbsp;&nbsp;&nbsp;3.2\. [Erreur sur CI](#3.2.erreur-sur-ci)
+&nbsp;&nbsp;&nbsp;&nbsp;3.3\. [Erreur sur release](#3.3.erreur-sur-release)
+&nbsp;&nbsp;&nbsp;&nbsp;3.4\. [Release non viable](#3.4.release-non-viable)
+&nbsp;&nbsp;&nbsp;&nbsp;3.5\. [Feature réalisée mais abandonnée](#3.5.feature-abandonnee)
+&nbsp;&nbsp;&nbsp;&nbsp;3.6\. [Dépendance entre features en développement](#3.6.dependance-entre-features)
+&nbsp;&nbsp;&nbsp;&nbsp;3.7\. [Hotfix](#3.7.hotfix)
+&nbsp;&nbsp;&nbsp;&nbsp;3.8\. [Sous-projets](#3.8.sous-projets)
+&nbsp;&nbsp;&nbsp;&nbsp;3.9\. [Ticket trivial](#3.9.ticket-trivial)
+&nbsp;&nbsp;&nbsp;&nbsp;3.10\. [Transition](#3.10.transition)
+4\. [Autre proposition de workflow](#4.autre-proposition)
 
 
 <a name="1.introduction"></a>
@@ -48,7 +48,7 @@ Ce workflow a pour particularités :
 Nous souhaitons la présence d'une **branche stable** (en noir sur le schéma ci-dessous).
 L'idée est que seules les **releases** (en bleu sur le schéma) testées et approuvées peuvent être mergées dessus.
 
-Dans cette nouvelle approche chaque **feature** (ticket Redmine ou sous-projet Redmine, _cf._ sections [Sous-projet](#3.8.sous-projets) et [Ticket trivial](#3.9.ticket-trivial)) donne toujours lieu à la création d'une branche qui lui est propre (`F1` et `F2` en orange sur le schéma), branche toujours issue du dernier point stable. Mais une fois les tickets résolus, les branches correspondantes sont systématiquement mergées par le développeur sur la branche d'intégration continue (`CI`, en vert sur le schéma, étapes `a` et `b`).
+Dans cette nouvelle approche chaque **feature** (ticket Redmine ou sous-projet Redmine, _cf._ sections [Sous-projet](#3.8.sous-projets) et [Ticket trivial](#3.9.ticket-trivial)) donne toujours lieu à la création d'une branche qui lui est propre (`feature-1` et `feature-2` en orange sur le schéma), branche toujours issue du dernier point stable. Mais une fois les tickets résolus, les branches correspondantes sont systématiquement mergées par le développeur sur la branche d'intégration continue (`CI`, en vert sur le schéma, étapes `a` et `b`).
 Des tests unitaires à venir pourront ainsi s'assurer de la qualité et de la compatibilité des features.
 Cela doit permettre d'identifier un maximum de problèmes **avant** l'initialisation d'une nouvelle release et de gagner ainsi un temps précieux.
 
@@ -109,11 +109,11 @@ Le workflow est prêt pour une nouvelle itération.
 Des features créées à partir du dernier point stable sont mergées sur `CI`, puis sur la nouvelle branche de release (étape `a` du schéma ci-dessous).
 Comment réagir s'il apparaît que pour des raisons d'incompatiblité ou d'un manque de maturité des développements (ici la feature `F2`) la release s'avère non viable (étape `b`) ?
 
-La solution passe par la fermeture de la branche `release 1` (étape `b`), puis par la création d'une nouvelle release (étape `c`) qui ne contiendra qu'un sous-ensemble des tickets sélectionnés pour la release précédente.
-Ici la feature `F2` est écartée et la `F1` est mergée à la nouvelle release (étape `d`).
+La solution passe par la fermeture de la branche `release-1.1.0` (étape `b`), puis par la création d'une nouvelle release (étape `c`) qui ne contiendra qu'un sous-ensemble des tickets sélectionnés pour la release précédente.
+Ici la feature `feature-2` est écartée et la `feature-1` est mergée à la nouvelle release (étape `d`).
 
 Une fois la release qualifée, elle est taguée et mergée à la branche `stable` (étape `e` du schéma).
-La branche `F2`, qui fait toujours partie de la branche `CI`, pourra être corrigée par la suite et embarquée dans la prochaine release.
+La branche `feature-2`, qui fait toujours partie de la branche `CI`, pourra être corrigée par la suite et embarquée dans la prochaine release.
 
 ![](img/release_non_viable.png)
 
@@ -127,7 +127,7 @@ C'est-à-dire qu'elles ne seront jamais incluses dans une release, et donc jamai
 Si nous les laissons sur `CI`, les futures features devront être compatibles avec des fonctionnalités abandonnées, ce qui **n'est pas efficient**.
 `CI` et `stable` commenceraient à diverger.
 
-Supposons qu'une feature `F1` mergée sur `CI` (étape `a` des 2 schémas ci-dessous) est déclarée abandonnée quelques temps plus tard.
+Supposons qu'une feature `feature-1` mergée sur `CI` (étape `a` des 2 schémas ci-dessous) est déclarée abandonnée quelques temps plus tard.
 Deux solutions :
 
 * Soit un _contre-commit_ est réalisable, c'est-à-dire qu'il est possible d'annuler les évolutions de la branche en reprennant son développement, auquel cas il suffit de la merger à nouveau sur `CI` (étape `b` du schéma ci-dessous).
@@ -135,7 +135,7 @@ Deux solutions :
 ![](img/redmine_abandonne_2.png)
 
 * Soit le _contre-commit_ semble trop compliqué, et alors nous allons stopper l'utilisation de cette branche d'intégration continue (étape `b'` du schéma ci-dessous), pour en ouvrir une nouvelle à partir du plus récent point stable (branche `CI2`, étape `c`).
-Toutes les features non encore incluses dans une release (comme ici `F2`) doivent ensuite être mergées sur cette nouvelle branche (étape `d`).
+Toutes les features non encore incluses dans une release (comme ici `feature-2`) doivent ensuite être mergées sur cette nouvelle branche (étape `d`).
 On peut se permettre de ne pas le faire pour les features présentes dans l'éventuelle release en cours, car d'une part la release est sous intégration continue, et d'autre part toute feature postérieure à cette release reportera les évolutions sur `CI`.
 
 ![](img/redmine_abandonne.png)
@@ -146,10 +146,10 @@ On peut se permettre de ne pas le faire pour les features présentes dans l'éve
 
 Est-ce un problème si 2 features créées à partir du même dernier point stable se révèlent corrélées ?
 
-Par exemple une feature `F1` fait évoluer une partie du _noyau_ tandis qu'une feature `F2` est lancée en parallèle pour un ajout de fonctionnalité se reposant sur cette même partie du noyau.
+Par exemple une feature `feature-1` fait évoluer une partie du _noyau_ tandis qu'une feature `feature-2` est lancée en parallèle pour un ajout de fonctionnalité se reposant sur cette même partie du noyau.
 
-* Le développeur en charge de `F2` peut choisir de réaliser son ticket sans se soucier de `F1`. Le second des 2 à merger sur `CI` et sur la prochaine release devra résoudre les conflits...
-* Que `F1` soit finie ou non, le développeur `F2` peut avoir l'envie de merger `F1` dans sa propre branche et ainsi pouvoir récupérer les avancées de `F1` ou effectuer des tests plus représentatifs sur son poste.
+* Le développeur en charge de `feature-2` peut choisir de réaliser son ticket sans se soucier de `feature-1`. Le second des 2 à merger sur `CI` et sur la prochaine release devra résoudre les conflits...
+* Que `F1` soit finie ou non, le développeur `feature-2` peut avoir l'envie de merger `feature-1` dans sa propre branche et ainsi pouvoir récupérer les avancées de `feature-1` ou effectuer des tests plus représentatifs sur son poste.
 
 ![](img/note_note.png)
 Si la dépendance est prévisible et qu'il est possible de ne pas lancer ces 2 features en parallèle, alors ne pas s'en priver.
@@ -210,7 +210,7 @@ Le schéma ci-dessous se veut un exemple de transition possible entre une utilis
 * idéalement le basculement interviendrait tout juste après une mise en production (MEP) afin d'être le plus proche possible d'un point stable
 * la branche master serait dérivée en la branche **stable** afin de minimiser les risques de mauvais commit, et l'on réaliserait un tag de cette MEP (étape `b`)
 * on créerait la branche d'intégration continue (étape `c`)
-* les éventuelles branches de dév non mergées sur master (comme ici `dev3`) seraient dérivées en features (ici `F3`) pour embrasser la nouvelle convention de nommage (étape `d`). L'idéal étant d'y merger le nouveau tag pour s'intégrer au mieux dans le nouveau processus.
+* les éventuelles branches de dév non mergées sur master (comme ici `dev3`) seraient dérivées en features (ici `feature-2450`) pour embrasser la nouvelle convention de nommage (étape `d`). L'idéal étant d'y merger le nouveau tag pour s'intégrer au mieux dans le nouveau processus.
 
 À la suite de cela, le processus décrit plus haut dans la section [Nouvel usage](#3.1.nouvel-usage) (étape `e`) peut prendre le pas.
 
