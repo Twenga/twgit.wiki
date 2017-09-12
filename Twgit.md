@@ -79,7 +79,7 @@ Prérequis :
 Dans le répertoire de votre choix, par exemple `~/twgit`:
 
 ```bash
-git clone git@github.com:Twenga/twgit.git .
+git clone https://github.com/Twenga/twgit.git .
 sudo make install
 ```
 
